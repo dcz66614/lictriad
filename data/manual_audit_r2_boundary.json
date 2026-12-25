@@ -1,0 +1,12 @@
+[
+  {
+    "name": "teradataml",
+    "label": "CORRECT",
+    "justification": "Targeted boundary check (not in random sample): baseline 'Other/Proprietary License' + 'Teradata License Agreement' names no terms; actual terms are a 4-page LICENSE.pdf in the wheel a consumer must open."
+  },
+  {
+    "name": "rfc3987-syntax",
+    "label": "CORRECT",
+    "justification": "Targeted boundary check (not in random sample): expression and file are MIT, but Apache classifier contradicts them; flag correctly surfaces declared-source disagreement (likely stale classifier)."
+  }
+]

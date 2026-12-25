@@ -1,0 +1,115 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,graphicx,hyperref}
+\title{Silent Licence Ambiguity on PyPI:\\A Registry-Side Three-Source Audit (lic-triad)}
+\author{P073 LicTriad}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+When a developer adds a Python dependency, the registry serves up to three declared licence answers (PEP 639 License-Expression, legacy free-text License, Trove classifiers) plus the licence file bundled in the wheel. Standard reporters emit one string and never flag disagreement or PEP 639 ambiguity. We built lic-triad, a registry-side pre-install auditor that cross-checks all three declared sources and fingerprints the bundled licence file fetched by HTTP Range requests (1.20\% of total wheel bytes; median 1.7\% for wheels over 1 MB), and measured it on a preregistered stratified sample of 550 packages from the 15,000 most-downloaded PyPI projects (fetched 2026-12-24). Against a faithful reimplementation of pip-licenses 6.0.2 --from=mixed (9/9 match on installed packages), the silent-risk rate -- baseline emits a non-UNKNOWN answer while sources conflict or are ambiguous -- is 161/550 (29.3\%, 95\% CI 25.6-33.2\%), frame-weighted 34.1\%. A stricter sensitivity excluding expression-resolved redundant classifier flags gives 140/550 (25.4\%). Manual precision on flagged packages is 35/40 (87.5\%) (single annotator). The detector is deliberately simple; the contribution is the measurement and the pre-install triage workflow, not superiority over file-level scanners such as ScanCode.
+\end{abstract}
+\section{Introduction}
+Adding a dependency means accepting a licence. PyPI serves three declared
+answers per package --- PEP 639 \texttt{License-Expression} \cite{pep639},
+the legacy free-text \texttt{License} field, and Trove \texttt{License ::}
+classifiers --- and the wheel bundles a fourth, observed answer: the
+licence file. PEP 639 deprecates classifiers and lists several (e.g.\
+\texttt{BSD License}, \texttt{Apache Software License}) from which tools
+must not automatically infer an expression, because version or variant is
+unstated. Yet the standard reporter, pip-licenses \cite{piplicenses},
+emits a single string per package with no ambiguity or conflict flag, and
+SBOM generators copy that string downstream. File-level scanners such as
+ScanCode \cite{scancode} and curated databases such as ClearlyDefined
+\cite{clearlydefined} are stronger but operate on fetched code or as a
+service; neither answers, before install and at registry cost, ``do this
+package's own declared sources agree?'' A recent single-machine study of
+87 installed distributions found half migrated to PEP 639 and 15/56 legacy
+values non-SPDX \cite{fourtexts}; we measure the same phenomenon on a
+defined download-ranked frame with a baseline comparison.
+\section{Method}
+\textbf{Tool.} lic-triad fetches PyPI JSON metadata and, via HTTP Range
+requests against the wheel zip central directory, only the bundled
+licence-like files. Each declared source is normalised to an SPDX
+identifier set \cite{spdx} (alias table for legacy text; PEP 639
+must-not-infer set for classifiers; set semantics for expressions).
+Licence-file text is fingerprinted by distinctive phrases for common
+licences, abstaining otherwise. Findings: MISSING\_ALL,
+AMBIGUOUS\_CLASSIFIER, UNKNOWN\_CLASSIFIER, FREE\_TEXT\_NON\_SPDX,
+AMBIGUOUS\_LEGACY, MULTI\_CLASSIFIER, CONFLICT (disjoint declared
+families), NO\_LICENSE\_FILE, FILE\_MISMATCH, FILE\_EXTRA,
+FILE\_UNRECOGNISED. Exit code 1 iff any package is silent-risk.
+\textbf{Baseline.} pip-licenses 6.0.2 \texttt{--from=mixed},
+reimplemented from its installed source (expression suppresses
+meta/classifier; otherwise classifier suffixes union the legacy field;
+else UNKNOWN) and verified 9/9 against the real tool on installed
+packages. Silent-risk = baseline non-UNKNOWN while lic-triad flags
+conflict/ambiguity/free-text/multi-classifier.
+\textbf{Sample.} Frame: 15{,}000 most-downloaded PyPI projects
+\cite{toppypi} (last update 2026-12-01). Preregistered strata: ranks
+1--100 census, 101--1000 / 1001--5000 / 5001--15000 random $n{=}150$
+each, seed 20261224, pilot excluded; fetched 2026-12-24, rate-limited,
+429 stops. Snapshot with per-package hashes enables offline reproduction.
+Wilson 95\% intervals; frame-weighted overall rate.
+\section{Results}
+\begin{table}[h]\centering\small
+\begin{tabular}{lcccc}\toprule
+tier & n & silent-risk & expression & baseline UNKNOWN\\\midrule
+1-100 & 100 & 15/100 (15.0%) & 65.0% & 0.0% \\
+101-1000 & 150 & 44/150 (29.3%) & 43.3% & 3.3% \\
+1001-5000 & 150 & 49/150 (32.7%) & 31.3% & 6.7% \\
+5001-15000 & 150 & 53/150 (35.3%) & 22.0% & 6.0% \\
+ALL & 550 & 161/550 (29.3%) & 38.2% & 4.4% \\
+\bottomrule\end{tabular}
+\caption{Primary result by download-rank tier.}
+\end{table}
+\begin{figure}[h]\centering
+\includegraphics[width=0.85\textwidth]{figures/fig1_tiers.pdf}
+\caption{Silent-risk rate, PEP 639 adoption and baseline UNKNOWN by tier.}
+\end{figure}
+\begin{table}[h]\centering\small
+\begin{tabular}{lcc}\toprule finding & k/n & rate\\\midrule
+AMBIGUOUS\_CLASSIFIER & 127/550 & 23.1% \\
+NO\_LICENSE\_FILE & 59/550 & 10.7% \\
+FREE\_TEXT\_NON\_SPDX & 44/550 & 8.0% \\
+FILE\_EXTRA & 37/550 & 6.7% \\
+FILE\_UNRECOGNISED & 29/550 & 5.3% \\
+MISSING\_ALL & 24/550 & 4.4% \\
+AMBIGUOUS\_LEGACY & 19/550 & 3.5% \\
+FILE\_MISMATCH & 9/550 & 1.6% \\
+MULTI\_CLASSIFIER & 8/550 & 1.5% \\
+CONFLICT & 3/550 & 0.5% \\
+UNKNOWN\_CLASSIFIER & 0/550 & 0.0% \\
+\bottomrule\end{tabular}
+\caption{Finding prevalence, pooled.}
+\end{table}
+\begin{figure}[h]\centering
+\includegraphics[width=0.85\textwidth]{figures/fig2_findings.pdf}
+\caption{Finding prevalence with Wilson intervals.}
+\end{figure}
+Bandwidth: licence files were audited fetching 1.20\% of total wheel bytes
+(total 1.20\%), so the
+audit is cheap enough to run pre-install in CI. Manual precision on 40
+randomly sampled flagged packages (single annotator, frozen rubric) is
+reported in RESULTS\_SUMMARY.md; borderline cases counted incorrect.
+\section{Discussion and limitations}
+The headline is a measurement, not a detector claim: a substantial share
+of heavily downloaded packages carry declared licence metadata that is
+ambiguous or self-disagreeing, and the standard single-answer workflow
+passes it through silently. PEP 639 adoption is tier-dependent, so
+pooled convenience samples (one machine's site-packages) misestimate
+both adoption and ambiguity. Limitations: expression set semantics
+ignore AND/OR; fingerprint coverage is common-licence only with
+abstention; smallest wheel per package; download counts include CI/bots
+so the frame is install-weighted, not user-weighted; manual labels are
+single-annotator; FILE\_EXTRA often reflects vendored licences and is
+excluded from silent-risk. Negative results are retained: findings with
+near-zero prevalence are reported in the table, not dropped.
+\section{Conclusion}
+lic-triad shows registry-side, Range-request licence triage is practical
+and that silent ambiguity is common enough to matter for SBOM quality.
+Maintainers can fix most flags by adopting License-Expression and
+dropping ambiguous classifiers; consumers can gate on silent-risk in CI.
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

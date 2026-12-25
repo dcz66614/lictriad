@@ -1,0 +1,450 @@
+{
+  "tool": "pip-licenses 6.0.2",
+  "from": "mixed",
+  "n": 26,
+  "matches": 26,
+  "rows": [
+    {
+      "expression": "MIT",
+      "meta": "Apache-2.0",
+      "classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "expected": [
+        "MIT"
+      ],
+      "real": [
+        "MIT"
+      ],
+      "mine": [
+        "MIT"
+      ],
+      "match": true
+    },
+    {
+      "expression": "MIT",
+      "meta": null,
+      "classifiers": [],
+      "expected": [
+        "MIT"
+      ],
+      "real": [
+        "MIT"
+      ],
+      "mine": [
+        "MIT"
+      ],
+      "match": true
+    },
+    {
+      "expression": "Apache-2.0 OR MIT",
+      "meta": "BSD",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "Apache-2.0 OR MIT"
+      ],
+      "real": [
+        "Apache-2.0 OR MIT"
+      ],
+      "mine": [
+        "Apache-2.0 OR MIT"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "Apache-2.0",
+      "classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "expected": [
+        "Apache Software License",
+        "Apache-2.0"
+      ],
+      "real": [
+        "Apache Software License",
+        "Apache-2.0"
+      ],
+      "mine": [
+        "Apache Software License",
+        "Apache-2.0"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT",
+        "MIT License"
+      ],
+      "real": [
+        "MIT",
+        "MIT License"
+      ],
+      "mine": [
+        "MIT",
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT License"
+      ],
+      "real": [
+        "MIT License"
+      ],
+      "mine": [
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "MIT",
+      "classifiers": [],
+      "expected": [
+        "MIT"
+      ],
+      "real": [
+        "MIT"
+      ],
+      "mine": [
+        "MIT"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": "",
+      "meta": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT",
+        "MIT License"
+      ],
+      "real": [
+        "MIT",
+        "MIT License"
+      ],
+      "mine": [
+        "MIT",
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": "",
+      "meta": null,
+      "classifiers": [],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": "UNKNOWN",
+      "meta": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT",
+        "MIT License"
+      ],
+      "real": [
+        "MIT",
+        "MIT License"
+      ],
+      "mine": [
+        "MIT",
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": "UNKNOWN",
+      "meta": "MIT",
+      "classifiers": [],
+      "expected": [
+        "MIT"
+      ],
+      "real": [
+        "MIT"
+      ],
+      "mine": [
+        "MIT"
+      ],
+      "match": true
+    },
+    {
+      "expression": "UNKNOWN",
+      "meta": null,
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT License"
+      ],
+      "real": [
+        "MIT License"
+      ],
+      "mine": [
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": "UNKNOWN",
+      "meta": null,
+      "classifiers": [],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "UNKNOWN",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT License"
+      ],
+      "real": [
+        "MIT License"
+      ],
+      "mine": [
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "UNKNOWN",
+      "classifiers": [],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT License"
+      ],
+      "real": [
+        "MIT License"
+      ],
+      "mine": [
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "",
+      "classifiers": [],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "License :: OSI Approved"
+      ],
+      "expected": [
+        "UNKNOWN"
+      ],
+      "real": [
+        "UNKNOWN"
+      ],
+      "mine": [
+        "UNKNOWN"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": "Apache-2.0",
+      "classifiers": [
+        "License :: OSI Approved"
+      ],
+      "expected": [
+        "Apache-2.0"
+      ],
+      "real": [
+        "Apache-2.0"
+      ],
+      "mine": [
+        "Apache-2.0"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "License :: DFSG approved"
+      ],
+      "expected": [
+        "DFSG approved"
+      ],
+      "real": [
+        "DFSG approved"
+      ],
+      "mine": [
+        "DFSG approved"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "Programming Language :: Python",
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "expected": [
+        "MIT License"
+      ],
+      "real": [
+        "MIT License"
+      ],
+      "mine": [
+        "MIT License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "License"
+      ],
+      "expected": [
+        "License"
+      ],
+      "real": [
+        "License"
+      ],
+      "mine": [
+        "License"
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": " MIT ",
+      "classifiers": [],
+      "expected": [
+        " MIT "
+      ],
+      "real": [
+        " MIT "
+      ],
+      "mine": [
+        " MIT "
+      ],
+      "match": true
+    },
+    {
+      "expression": " MIT ",
+      "meta": "Apache-2.0",
+      "classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "expected": [
+        " MIT "
+      ],
+      "real": [
+        " MIT "
+      ],
+      "mine": [
+        " MIT "
+      ],
+      "match": true
+    },
+    {
+      "expression": null,
+      "meta": null,
+      "classifiers": [
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "expected": [
+        "Apache Software License",
+        "MIT License"
+      ],
+      "real": [
+        "Apache Software License",
+        "MIT License"
+      ],
+      "mine": [
+        "Apache Software License",
+        "MIT License"
+      ],
+      "match": true
+    }
+  ]
+}

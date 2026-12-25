@@ -1,0 +1,418 @@
+[
+  {
+    "name": "httpx",
+    "version": "0.29.0",
+    "rank": 31,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "INCORRECT",
+    "justification": "expression BSD-3-Clause resolves; baseline suppresses redundant ambiguous classifier, answer complete"
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "rank": 68,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "aiosignal",
+    "version": "1.4.0",
+    "rank": 70,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "sortedcontainers",
+    "version": "2.4.0",
+    "rank": 141,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "ormsgpack",
+    "version": "1.13.1",
+    "rank": 429,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "label": "INCORRECT",
+    "justification": "expression resolves dual licence; ambiguous classifier redundant and suppressed by baseline"
+  },
+  {
+    "name": "amqp",
+    "version": "5.4.2",
+    "rank": 446,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "webcolors",
+    "version": "25.10.0",
+    "rank": 478,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "ddtrace",
+    "version": "4.18.0",
+    "rank": 501,
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "NO_LICENSE_FILE"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "omegaconf",
+    "version": "2.4.0",
+    "rank": 540,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "rfc3987-syntax",
+    "version": "1.1.0",
+    "rank": 604,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "scikit-image",
+    "version": "0.26.0",
+    "rank": 616,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "db-dtypes",
+    "version": "1.9.0",
+    "rank": 710,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "snowflake-sqlalchemy",
+    "version": "2.1.0",
+    "rank": 797,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "INCORRECT",
+    "justification": "expression Apache-2.0 resolves; ambiguous classifier redundant/suppressed"
+  },
+  {
+    "name": "google-cloud-monitoring",
+    "version": "2.32.0",
+    "rank": 818,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "rfc3986",
+    "version": "2.0.0",
+    "rank": 823,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "vulture",
+    "version": "2.16",
+    "rank": 875,
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "jupyter-console",
+    "version": "6.6.3",
+    "rank": 1084,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "nvidia-nvtx-cu12",
+    "version": "12.9.79",
+    "rank": 1085,
+    "findings": [
+      "CONFLICT"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "sqlalchemy-spanner",
+    "version": "1.21.1",
+    "rank": 1553,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "celery-types",
+    "version": "0.26.0",
+    "rank": 1814,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "INCORRECT",
+    "justification": "expression Apache-2.0 resolves; ambiguous classifier redundant/suppressed"
+  },
+  {
+    "name": "pymilvus",
+    "version": "3.0.7",
+    "rank": 2344,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "ibm-db",
+    "version": "3.4.0",
+    "rank": 2601,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "jinja2-ansible-filters",
+    "version": "1.3.2",
+    "rank": 2730,
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "browsermob-proxy",
+    "version": "0.8.0",
+    "rank": 2963,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "NO_LICENSE_FILE"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "kafka-python-ng",
+    "version": "2.2.3",
+    "rank": 3792,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "databricks-feature-engineering",
+    "version": "0.21.0",
+    "rank": 3857,
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "FILE_UNRECOGNISED"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "catkin-pkg",
+    "version": "1.1.1",
+    "rank": 4888,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "jupyter-packaging",
+    "version": "0.12.3",
+    "rank": 5945,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "lime",
+    "version": "0.2.0.1",
+    "rank": 6816,
+    "findings": [
+      "AMBIGUOUS_LEGACY"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "teradataml",
+    "version": "20.0.0.12",
+    "rank": 6919,
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "FILE_UNRECOGNISED"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "pyodata",
+    "version": "1.12.3",
+    "rank": 7523,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "json-spec",
+    "version": "0.12.0",
+    "rank": 7557,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "cosl",
+    "version": "1.12.1",
+    "rank": 8243,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "pykeepass",
+    "version": "4.2.0",
+    "rank": 8405,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "arcticdb",
+    "version": "7.4.0",
+    "rank": 8580,
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "gfpgan",
+    "version": "1.3.8",
+    "rank": 9722,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FILE_EXTRA"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "aws-cdk.aws-s3",
+    "version": "1.204.0",
+    "rank": 10312,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "INCORRECT",
+    "justification": "bare OSI Approved classifier carries no licence claim; legacy Apache-2.0 answer complete"
+  },
+  {
+    "name": "android_backup",
+    "version": "0.2.0",
+    "rank": 11926,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "solara-ui",
+    "version": "1.69.2",
+    "rank": 13202,
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  },
+  {
+    "name": "alibabacloud-gpdb20160503",
+    "version": "5.14.3",
+    "rank": 14070,
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "NO_LICENSE_FILE"
+    ],
+    "label": "CORRECT",
+    "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond"
+  }
+]

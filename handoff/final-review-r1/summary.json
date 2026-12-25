@@ -1,0 +1,1451 @@
+{
+  "bandwidth": {
+    "median_ratio": 0.8136,
+    "median_ratio_wheels_over_1mb": 0.0165,
+    "total_fetched_bytes": 27060710,
+    "total_ratio": 0.012,
+    "total_wheel_bytes": 2250813623,
+    "wheels": 534,
+    "wheels_over_1mb": 105
+  },
+  "examples": {
+    "AMBIGUOUS_CLASSIFIER": {
+      "ambiguous_classifiers": [
+        "Apache Software License"
+      ],
+      "baseline": [
+        "Apache Software License",
+        "Apache-2.0"
+      ],
+      "declared": {
+        "classifier": [],
+        "expression": [],
+        "legacy": [
+          "Apache-2.0"
+        ]
+      },
+      "file_ids": [
+        "Apache-2.0"
+      ],
+      "name": "requests",
+      "rank": 8,
+      "version": "2.34.2"
+    },
+    "AMBIGUOUS_LEGACY": {
+      "ambiguous_classifiers": [
+        "BSD License"
+      ],
+      "baseline": [
+        "BSD",
+        "BSD License"
+      ],
+      "declared": {
+        "classifier": [],
+        "expression": [],
+        "legacy": []
+      },
+      "file_ids": [
+        "BSD-2-Clause"
+      ],
+      "name": "pyasn1-modules",
+      "rank": 94,
+      "version": "0.4.2"
+    },
+    "CONFLICT": {
+      "ambiguous_classifiers": [],
+      "baseline": [
+        "LicenseRef-NVIDIA-Proprietary",
+        "Other/Proprietary License"
+      ],
+      "declared": {
+        "classifier": [
+          "LicenseRef-Proprietary"
+        ],
+        "expression": [],
+        "legacy": [
+          "LicenseRef-NVIDIA-Proprietary"
+        ]
+      },
+      "file_ids": [],
+      "name": "nvidia-cusolver-cu12",
+      "rank": 1000,
+      "version": "11.7.5.82"
+    },
+    "FILE_EXTRA": {
+      "ambiguous_classifiers": [
+        "Apache Software License"
+      ],
+      "baseline": [
+        "Apache 2.0",
+        "Apache Software License"
+      ],
+      "declared": {
+        "classifier": [],
+        "expression": [],
+        "legacy": [
+          "Apache-2.0"
+        ]
+      },
+      "file_ids": [
+        "Apache-2.0",
+        "BSD-3-Clause",
+        "LGPL-2.1-only",
+        "MIT"
+      ],
+      "name": "opencv-python-headless",
+      "rank": 384,
+      "version": "5.1.0.95"
+    },
+    "FILE_MISMATCH": {
+      "ambiguous_classifiers": [
+        "BSD License",
+        "GNU General Public License (GPL)"
+      ],
+      "baseline": [
+        "BSD License",
+        "GNU General Public License (GPL)",
+        "Public Domain"
+      ],
+      "declared": {
+        "classifier": [
+          "LicenseRef-Public-Domain"
+        ],
+        "expression": [],
+        "legacy": []
+      },
+      "file_ids": [
+        "BSD-2-Clause",
+        "GPL-3.0-only",
+        "ISC"
+      ],
+      "name": "docutils",
+      "rank": 245,
+      "version": "0.23.2"
+    },
+    "FILE_UNRECOGNISED": {
+      "ambiguous_classifiers": [],
+      "baseline": [
+        "LicenseRef-NVIDIA-Proprietary",
+        "Other/Proprietary License"
+      ],
+      "declared": {
+        "classifier": [
+          "LicenseRef-Proprietary"
+        ],
+        "expression": [],
+        "legacy": [
+          "LicenseRef-NVIDIA-Proprietary"
+        ]
+      },
+      "file_ids": [],
+      "name": "nvidia-cusolver-cu12",
+      "rank": 1000,
+      "version": "11.7.5.82"
+    },
+    "FREE_TEXT_NON_SPDX": {
+      "ambiguous_classifiers": [
+        "BSD License"
+      ],
+      "baseline": [
+        "BSD License",
+        "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n         All rights reserved.\n         \n         Redistr"
+      ],
+      "declared": {
+        "classifier": [],
+        "expression": [],
+        "legacy": []
+      },
+      "file_ids": [],
+      "name": "scipy",
+      "rank": 86,
+      "version": "1.18.1"
+    },
+    "MULTI_CLASSIFIER": {
+      "ambiguous_classifiers": [
+        "Apache Software License"
+      ],
+      "baseline": [
+        "Apache Software License",
+        "MIT License",
+        "MIT OR Apache-2.0"
+      ],
+      "declared": {
+        "classifier": [
+          "MIT"
+        ],
+        "expression": [],
+        "legacy": [
+          "Apache-2.0",
+          "MIT"
+        ]
+      },
+      "file_ids": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "name": "sniffio",
+      "rank": 68,
+      "version": "1.3.1"
+    },
+    "NO_LICENSE_FILE": {
+      "ambiguous_classifiers": [
+        "BSD License"
+      ],
+      "baseline": [
+        "BSD License",
+        "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n         All rights reserved.\n         \n         Redistr"
+      ],
+      "declared": {
+        "classifier": [],
+        "expression": [],
+        "legacy": []
+      },
+      "file_ids": [],
+      "name": "scipy",
+      "rank": 86,
+      "version": "1.18.1"
+    }
+  },
+  "fetch": {
+    "failures": [],
+    "meta": {
+      "fetch_date": "2026-12-24",
+      "frame_last_update": "2026-12-01 06:58:41",
+      "frame_rows": 15000,
+      "frame_sha256": "d502e930718526669932733ad284d921e2bcd6b315148c810382a9d20113c9e0",
+      "frame_url": "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json"
+    },
+    "sample_n": 538,
+    "stopped_429": false
+  },
+  "manual_precision": {
+    "ci95": [
+      0.7389,
+      0.9454
+    ],
+    "k": 35,
+    "labels": [
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "expression BSD-3-Clause resolves; baseline suppresses redundant ambiguous classifier, answer complete",
+        "label": "INCORRECT",
+        "name": "httpx",
+        "rank": 31,
+        "version": "0.29.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "MULTI_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "sniffio",
+        "rank": 68,
+        "version": "1.3.1"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "aiosignal",
+        "rank": 70,
+        "version": "1.4.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "sortedcontainers",
+        "rank": 141,
+        "version": "2.4.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "MULTI_CLASSIFIER"
+        ],
+        "justification": "expression resolves dual licence; ambiguous classifier redundant and suppressed by baseline",
+        "label": "INCORRECT",
+        "name": "ormsgpack",
+        "rank": 429,
+        "version": "1.13.1"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "AMBIGUOUS_LEGACY"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "amqp",
+        "rank": 446,
+        "version": "5.4.2"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "webcolors",
+        "rank": 478,
+        "version": "25.10.0"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX",
+          "NO_LICENSE_FILE"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "ddtrace",
+        "rank": 501,
+        "version": "4.18.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "omegaconf",
+        "rank": 540,
+        "version": "2.4.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "rfc3987-syntax",
+        "rank": 604,
+        "version": "1.1.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "scikit-image",
+        "rank": 616,
+        "version": "0.26.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "db-dtypes",
+        "rank": 710,
+        "version": "1.9.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "expression Apache-2.0 resolves; ambiguous classifier redundant/suppressed",
+        "label": "INCORRECT",
+        "name": "snowflake-sqlalchemy",
+        "rank": 797,
+        "version": "2.1.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "google-cloud-monitoring",
+        "rank": 818,
+        "version": "2.32.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "rfc3986",
+        "rank": 823,
+        "version": "2.0.0"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "vulture",
+        "rank": 875,
+        "version": "2.16"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "jupyter-console",
+        "rank": 1084,
+        "version": "6.6.3"
+      },
+      {
+        "findings": [
+          "CONFLICT"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "nvidia-nvtx-cu12",
+        "rank": 1085,
+        "version": "12.9.79"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "sqlalchemy-spanner",
+        "rank": 1553,
+        "version": "1.21.1"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "expression Apache-2.0 resolves; ambiguous classifier redundant/suppressed",
+        "label": "INCORRECT",
+        "name": "celery-types",
+        "rank": 1814,
+        "version": "0.26.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "pymilvus",
+        "rank": 2344,
+        "version": "3.0.7"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "ibm-db",
+        "rank": 2601,
+        "version": "3.4.0"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "jinja2-ansible-filters",
+        "rank": 2730,
+        "version": "1.3.2"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "NO_LICENSE_FILE"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "browsermob-proxy",
+        "rank": 2963,
+        "version": "0.8.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "kafka-python-ng",
+        "rank": 3792,
+        "version": "2.2.3"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX",
+          "FILE_UNRECOGNISED"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "databricks-feature-engineering",
+        "rank": 3857,
+        "version": "0.21.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "AMBIGUOUS_LEGACY"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "catkin-pkg",
+        "rank": 4888,
+        "version": "1.1.1"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "jupyter-packaging",
+        "rank": 5945,
+        "version": "0.12.3"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_LEGACY"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "lime",
+        "rank": 6816,
+        "version": "0.2.0.1"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX",
+          "FILE_UNRECOGNISED"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "teradataml",
+        "rank": 6919,
+        "version": "20.0.0.12"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "pyodata",
+        "rank": 7523,
+        "version": "1.12.3"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "MULTI_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "json-spec",
+        "rank": 7557,
+        "version": "0.12.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "cosl",
+        "rank": 8243,
+        "version": "1.12.1"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "AMBIGUOUS_LEGACY"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "pykeepass",
+        "rank": 8405,
+        "version": "4.2.0"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "arcticdb",
+        "rank": 8580,
+        "version": "7.4.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "FILE_EXTRA"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "gfpgan",
+        "rank": 9722,
+        "version": "1.3.8"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "bare OSI Approved classifier carries no licence claim; legacy Apache-2.0 answer complete",
+        "label": "INCORRECT",
+        "name": "aws-cdk.aws-s3",
+        "rank": 10312,
+        "version": "1.204.0"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "android_backup",
+        "rank": 11926,
+        "version": "0.2.0"
+      },
+      {
+        "findings": [
+          "FREE_TEXT_NON_SPDX"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "solara-ui",
+        "rank": 13202,
+        "version": "1.69.2"
+      },
+      {
+        "findings": [
+          "AMBIGUOUS_CLASSIFIER",
+          "NO_LICENSE_FILE"
+        ],
+        "justification": "declared source(s) ambiguous/conflicting/free-text as flagged; baseline emits unflagged answer a reviewer must look beyond",
+        "label": "CORRECT",
+        "name": "alibabacloud-gpdb20160503",
+        "rank": 14070,
+        "version": "5.14.3"
+      }
+    ],
+    "n": 40,
+    "rate": 0.875
+  },
+  "n_records": 550,
+  "silent_risk_frame_weighted": 0.3413,
+  "silent_risk_strict_sensitivity": {
+    "ci95": [
+      0.2199,
+      0.2926
+    ],
+    "k": 140,
+    "n": 550,
+    "rate": 0.2545
+  },
+  "tiers": {
+    "1-100": {
+      "baseline_unknown": {
+        "ci95": [
+          0.0,
+          0.037
+        ],
+        "k": 0,
+        "n": 100,
+        "rate": 0.0
+      },
+      "findings": {
+        "AMBIGUOUS_CLASSIFIER": {
+          "ci95": [
+            0.0931,
+            0.2328
+          ],
+          "k": 15,
+          "n": 100,
+          "rate": 0.15
+        },
+        "AMBIGUOUS_LEGACY": {
+          "ci95": [
+            0.0018,
+            0.0545
+          ],
+          "k": 1,
+          "n": 100,
+          "rate": 0.01
+        },
+        "CONFLICT": {
+          "ci95": [
+            0.0,
+            0.037
+          ],
+          "k": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "FILE_EXTRA": {
+          "ci95": [
+            0.0625,
+            0.1863
+          ],
+          "k": 11,
+          "n": 100,
+          "rate": 0.11
+        },
+        "FILE_MISMATCH": {
+          "ci95": [
+            0.0018,
+            0.0545
+          ],
+          "k": 1,
+          "n": 100,
+          "rate": 0.01
+        },
+        "FILE_UNRECOGNISED": {
+          "ci95": [
+            0.0018,
+            0.0545
+          ],
+          "k": 1,
+          "n": 100,
+          "rate": 0.01
+        },
+        "FREE_TEXT_NON_SPDX": {
+          "ci95": [
+            0.0018,
+            0.0545
+          ],
+          "k": 1,
+          "n": 100,
+          "rate": 0.01
+        },
+        "MISSING_ALL": {
+          "ci95": [
+            0.0,
+            0.037
+          ],
+          "k": 0,
+          "n": 100,
+          "rate": 0.0
+        },
+        "MULTI_CLASSIFIER": {
+          "ci95": [
+            0.0018,
+            0.0545
+          ],
+          "k": 1,
+          "n": 100,
+          "rate": 0.01
+        },
+        "NO_LICENSE_FILE": {
+          "ci95": [
+            0.0215,
+            0.1118
+          ],
+          "k": 5,
+          "n": 100,
+          "rate": 0.05
+        },
+        "UNKNOWN_CLASSIFIER": {
+          "ci95": [
+            0.0,
+            0.037
+          ],
+          "k": 0,
+          "n": 100,
+          "rate": 0.0
+        }
+      },
+      "has_classifier": {
+        "ci95": [
+          0.2189,
+          0.3959
+        ],
+        "k": 30,
+        "n": 100,
+        "rate": 0.3
+      },
+      "has_expression": {
+        "ci95": [
+          0.5525,
+          0.7364
+        ],
+        "k": 65,
+        "n": 100,
+        "rate": 0.65
+      },
+      "has_legacy": {
+        "ci95": [
+          0.2189,
+          0.3959
+        ],
+        "k": 30,
+        "n": 100,
+        "rate": 0.3
+      },
+      "has_wheel": {
+        "ci95": [
+          0.963,
+          1.0
+        ],
+        "k": 100,
+        "n": 100,
+        "rate": 1.0
+      },
+      "n": 100,
+      "silent_risk": {
+        "ci95": [
+          0.0931,
+          0.2328
+        ],
+        "k": 15,
+        "n": 100,
+        "rate": 0.15
+      }
+    },
+    "1001-5000": {
+      "baseline_unknown": {
+        "ci95": [
+          0.0366,
+          0.1184
+        ],
+        "k": 10,
+        "n": 150,
+        "rate": 0.0667
+      },
+      "findings": {
+        "AMBIGUOUS_CLASSIFIER": {
+          "ci95": [
+            0.1846,
+            0.3214
+          ],
+          "k": 37,
+          "n": 150,
+          "rate": 0.2467
+        },
+        "AMBIGUOUS_LEGACY": {
+          "ci95": [
+            0.0273,
+            0.1017
+          ],
+          "k": 8,
+          "n": 150,
+          "rate": 0.0533
+        },
+        "CONFLICT": {
+          "ci95": [
+            0.0012,
+            0.0368
+          ],
+          "k": 1,
+          "n": 150,
+          "rate": 0.0067
+        },
+        "FILE_EXTRA": {
+          "ci95": [
+            0.0319,
+            0.1101
+          ],
+          "k": 9,
+          "n": 150,
+          "rate": 0.06
+        },
+        "FILE_MISMATCH": {
+          "ci95": [
+            0.0068,
+            0.0571
+          ],
+          "k": 3,
+          "n": 150,
+          "rate": 0.02
+        },
+        "FILE_UNRECOGNISED": {
+          "ci95": [
+            0.0366,
+            0.1184
+          ],
+          "k": 10,
+          "n": 150,
+          "rate": 0.0667
+        },
+        "FREE_TEXT_NON_SPDX": {
+          "ci95": [
+            0.0513,
+            0.1426
+          ],
+          "k": 13,
+          "n": 150,
+          "rate": 0.0867
+        },
+        "MISSING_ALL": {
+          "ci95": [
+            0.0366,
+            0.1184
+          ],
+          "k": 10,
+          "n": 150,
+          "rate": 0.0667
+        },
+        "MULTI_CLASSIFIER": {
+          "ci95": [
+            0.0037,
+            0.0473
+          ],
+          "k": 2,
+          "n": 150,
+          "rate": 0.0133
+        },
+        "NO_LICENSE_FILE": {
+          "ci95": [
+            0.0615,
+            0.1584
+          ],
+          "k": 15,
+          "n": 150,
+          "rate": 0.1
+        },
+        "UNKNOWN_CLASSIFIER": {
+          "ci95": [
+            0.0,
+            0.025
+          ],
+          "k": 0,
+          "n": 150,
+          "rate": 0.0
+        }
+      },
+      "has_classifier": {
+        "ci95": [
+          0.48,
+          0.637
+        ],
+        "k": 84,
+        "n": 150,
+        "rate": 0.56
+      },
+      "has_expression": {
+        "ci95": [
+          0.2445,
+          0.3914
+        ],
+        "k": 47,
+        "n": 150,
+        "rate": 0.3133
+      },
+      "has_legacy": {
+        "ci95": [
+          0.421,
+          0.579
+        ],
+        "k": 75,
+        "n": 150,
+        "rate": 0.5
+      },
+      "has_wheel": {
+        "ci95": [
+          0.9243,
+          0.9857
+        ],
+        "k": 145,
+        "n": 150,
+        "rate": 0.9667
+      },
+      "n": 150,
+      "silent_risk": {
+        "ci95": [
+          0.2568,
+          0.4052
+        ],
+        "k": 49,
+        "n": 150,
+        "rate": 0.3267
+      }
+    },
+    "101-1000": {
+      "baseline_unknown": {
+        "ci95": [
+          0.0143,
+          0.0757
+        ],
+        "k": 5,
+        "n": 150,
+        "rate": 0.0333
+      },
+      "findings": {
+        "AMBIGUOUS_CLASSIFIER": {
+          "ci95": [
+            0.1787,
+            0.3143
+          ],
+          "k": 36,
+          "n": 150,
+          "rate": 0.24
+        },
+        "AMBIGUOUS_LEGACY": {
+          "ci95": [
+            0.0143,
+            0.0757
+          ],
+          "k": 5,
+          "n": 150,
+          "rate": 0.0333
+        },
+        "CONFLICT": {
+          "ci95": [
+            0.0012,
+            0.0368
+          ],
+          "k": 1,
+          "n": 150,
+          "rate": 0.0067
+        },
+        "FILE_EXTRA": {
+          "ci95": [
+            0.0513,
+            0.1426
+          ],
+          "k": 13,
+          "n": 150,
+          "rate": 0.0867
+        },
+        "FILE_MISMATCH": {
+          "ci95": [
+            0.0068,
+            0.0571
+          ],
+          "k": 3,
+          "n": 150,
+          "rate": 0.02
+        },
+        "FILE_UNRECOGNISED": {
+          "ci95": [
+            0.0273,
+            0.1017
+          ],
+          "k": 8,
+          "n": 150,
+          "rate": 0.0533
+        },
+        "FREE_TEXT_NON_SPDX": {
+          "ci95": [
+            0.0513,
+            0.1426
+          ],
+          "k": 13,
+          "n": 150,
+          "rate": 0.0867
+        },
+        "MISSING_ALL": {
+          "ci95": [
+            0.0143,
+            0.0757
+          ],
+          "k": 5,
+          "n": 150,
+          "rate": 0.0333
+        },
+        "MULTI_CLASSIFIER": {
+          "ci95": [
+            0.0037,
+            0.0473
+          ],
+          "k": 2,
+          "n": 150,
+          "rate": 0.0133
+        },
+        "NO_LICENSE_FILE": {
+          "ci95": [
+            0.0414,
+            0.1265
+          ],
+          "k": 11,
+          "n": 150,
+          "rate": 0.0733
+        },
+        "UNKNOWN_CLASSIFIER": {
+          "ci95": [
+            0.0,
+            0.025
+          ],
+          "k": 0,
+          "n": 150,
+          "rate": 0.0
+        }
+      },
+      "has_classifier": {
+        "ci95": [
+          0.4406,
+          0.5985
+        ],
+        "k": 78,
+        "n": 150,
+        "rate": 0.52
+      },
+      "has_expression": {
+        "ci95": [
+          0.3567,
+          0.5133
+        ],
+        "k": 65,
+        "n": 150,
+        "rate": 0.4333
+      },
+      "has_legacy": {
+        "ci95": [
+          0.3503,
+          0.5067
+        ],
+        "k": 64,
+        "n": 150,
+        "rate": 0.4267
+      },
+      "has_wheel": {
+        "ci95": [
+          0.9632,
+          0.9988
+        ],
+        "k": 149,
+        "n": 150,
+        "rate": 0.9933
+      },
+      "n": 150,
+      "silent_risk": {
+        "ci95": [
+          0.2264,
+          0.3706
+        ],
+        "k": 44,
+        "n": 150,
+        "rate": 0.2933
+      }
+    },
+    "5001-15000": {
+      "baseline_unknown": {
+        "ci95": [
+          0.0319,
+          0.1101
+        ],
+        "k": 9,
+        "n": 150,
+        "rate": 0.06
+      },
+      "findings": {
+        "AMBIGUOUS_CLASSIFIER": {
+          "ci95": [
+            0.1964,
+            0.3356
+          ],
+          "k": 39,
+          "n": 150,
+          "rate": 0.26
+        },
+        "AMBIGUOUS_LEGACY": {
+          "ci95": [
+            0.0143,
+            0.0757
+          ],
+          "k": 5,
+          "n": 150,
+          "rate": 0.0333
+        },
+        "CONFLICT": {
+          "ci95": [
+            0.0012,
+            0.0368
+          ],
+          "k": 1,
+          "n": 150,
+          "rate": 0.0067
+        },
+        "FILE_EXTRA": {
+          "ci95": [
+            0.0104,
+            0.0666
+          ],
+          "k": 4,
+          "n": 150,
+          "rate": 0.0267
+        },
+        "FILE_MISMATCH": {
+          "ci95": [
+            0.0037,
+            0.0473
+          ],
+          "k": 2,
+          "n": 150,
+          "rate": 0.0133
+        },
+        "FILE_UNRECOGNISED": {
+          "ci95": [
+            0.0366,
+            0.1184
+          ],
+          "k": 10,
+          "n": 150,
+          "rate": 0.0667
+        },
+        "FREE_TEXT_NON_SPDX": {
+          "ci95": [
+            0.072,
+            0.174
+          ],
+          "k": 17,
+          "n": 150,
+          "rate": 0.1133
+        },
+        "MISSING_ALL": {
+          "ci95": [
+            0.0319,
+            0.1101
+          ],
+          "k": 9,
+          "n": 150,
+          "rate": 0.06
+        },
+        "MULTI_CLASSIFIER": {
+          "ci95": [
+            0.0068,
+            0.0571
+          ],
+          "k": 3,
+          "n": 150,
+          "rate": 0.02
+        },
+        "NO_LICENSE_FILE": {
+          "ci95": [
+            0.1324,
+            0.2566
+          ],
+          "k": 28,
+          "n": 150,
+          "rate": 0.1867
+        },
+        "UNKNOWN_CLASSIFIER": {
+          "ci95": [
+            0.0,
+            0.025
+          ],
+          "k": 0,
+          "n": 150,
+          "rate": 0.0
+        }
+      },
+      "has_classifier": {
+        "ci95": [
+          0.5,
+          0.656
+        ],
+        "k": 87,
+        "n": 150,
+        "rate": 0.58
+      },
+      "has_expression": {
+        "ci95": [
+          0.1612,
+          0.2928
+        ],
+        "k": 33,
+        "n": 150,
+        "rate": 0.22
+      },
+      "has_legacy": {
+        "ci95": [
+          0.5742,
+          0.7248
+        ],
+        "k": 98,
+        "n": 150,
+        "rate": 0.6533
+      },
+      "has_wheel": {
+        "ci95": [
+          0.8816,
+          0.9634
+        ],
+        "k": 140,
+        "n": 150,
+        "rate": 0.9333
+      },
+      "n": 150,
+      "silent_risk": {
+        "ci95": [
+          0.2814,
+          0.4326
+        ],
+        "k": 53,
+        "n": 150,
+        "rate": 0.3533
+      }
+    },
+    "ALL": {
+      "baseline_unknown": {
+        "ci95": [
+          0.0295,
+          0.0641
+        ],
+        "k": 24,
+        "n": 550,
+        "rate": 0.0436
+      },
+      "findings": {
+        "AMBIGUOUS_CLASSIFIER": {
+          "ci95": [
+            0.1976,
+            0.2679
+          ],
+          "k": 127,
+          "n": 550,
+          "rate": 0.2309
+        },
+        "AMBIGUOUS_LEGACY": {
+          "ci95": [
+            0.0222,
+            0.0533
+          ],
+          "k": 19,
+          "n": 550,
+          "rate": 0.0345
+        },
+        "CONFLICT": {
+          "ci95": [
+            0.0019,
+            0.0159
+          ],
+          "k": 3,
+          "n": 550,
+          "rate": 0.0055
+        },
+        "FILE_EXTRA": {
+          "ci95": [
+            0.0492,
+            0.0914
+          ],
+          "k": 37,
+          "n": 550,
+          "rate": 0.0673
+        },
+        "FILE_MISMATCH": {
+          "ci95": [
+            0.0086,
+            0.0308
+          ],
+          "k": 9,
+          "n": 550,
+          "rate": 0.0164
+        },
+        "FILE_UNRECOGNISED": {
+          "ci95": [
+            0.037,
+            0.0747
+          ],
+          "k": 29,
+          "n": 550,
+          "rate": 0.0527
+        },
+        "FREE_TEXT_NON_SPDX": {
+          "ci95": [
+            0.0601,
+            0.1057
+          ],
+          "k": 44,
+          "n": 550,
+          "rate": 0.08
+        },
+        "MISSING_ALL": {
+          "ci95": [
+            0.0295,
+            0.0641
+          ],
+          "k": 24,
+          "n": 550,
+          "rate": 0.0436
+        },
+        "MULTI_CLASSIFIER": {
+          "ci95": [
+            0.0074,
+            0.0284
+          ],
+          "k": 8,
+          "n": 550,
+          "rate": 0.0145
+        },
+        "NO_LICENSE_FILE": {
+          "ci95": [
+            0.0841,
+            0.1359
+          ],
+          "k": 59,
+          "n": 550,
+          "rate": 0.1073
+        },
+        "UNKNOWN_CLASSIFIER": {
+          "ci95": [
+            0.0,
+            0.0069
+          ],
+          "k": 0,
+          "n": 550,
+          "rate": 0.0
+        }
+      },
+      "has_classifier": {
+        "ci95": [
+          0.4656,
+          0.5489
+        ],
+        "k": 279,
+        "n": 550,
+        "rate": 0.5073
+      },
+      "has_expression": {
+        "ci95": [
+          0.3422,
+          0.4231
+        ],
+        "k": 210,
+        "n": 550,
+        "rate": 0.3818
+      },
+      "has_legacy": {
+        "ci95": [
+          0.4439,
+          0.5272
+        ],
+        "k": 267,
+        "n": 550,
+        "rate": 0.4855
+      },
+      "has_wheel": {
+        "ci95": [
+          0.9533,
+          0.982
+        ],
+        "k": 534,
+        "n": 550,
+        "rate": 0.9709
+      },
+      "n": 550,
+      "silent_risk": {
+        "ci95": [
+          0.2562,
+          0.3321
+        ],
+        "k": 161,
+        "n": 550,
+        "rate": 0.2927
+      }
+    }
+  }
+}

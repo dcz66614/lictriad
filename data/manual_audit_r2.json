@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Jinja2",
+    "label": "CORRECT",
+    "justification": "Baseline is only 'BSD License'; variant (file shows BSD-3-Clause) cannot be determined from baseline."
+  },
+  {
+    "name": "scipy",
+    "label": "CORRECT",
+    "justification": "Baseline pairs coarse 'BSD License' with a 55kB text blob; bundled files also carry GPL-3.0 vendored terms baseline never names."
+  },
+  {
+    "name": "psycopg2-binary",
+    "label": "CORRECT",
+    "justification": "'LGPL with exceptions' states neither version nor exception; file specifies LGPL-3.0-or-later."
+  },
+  {
+    "name": "kiwisolver",
+    "label": "INCORRECT",
+    "justification": "Legacy text in baseline itself opens 'Modified BSD License (also known as New or Revised BSD)' = BSD-3-Clause; ambiguity is formal, not silent."
+  },
+  {
+    "name": "nodeenv",
+    "label": "CORRECT",
+    "justification": "Baseline 'BSD'/'BSD License' twice, variant unstated; file is BSD-2-Clause."
+  },
+  {
+    "name": "docutils",
+    "label": "CORRECT",
+    "justification": "BSD+GPL+Public Domain classifiers with no stated relation; files add BSD-0/BSD-2/GPL-3.0/ISC components baseline cannot express."
+  },
+  {
+    "name": "bleach",
+    "label": "CORRECT",
+    "justification": "Legacy 'Apache Software License' gives no version; file is Apache-2.0 and vendored html5lib is MIT, neither in baseline."
+  },
+  {
+    "name": "nbconvert",
+    "label": "INCORRECT",
+    "justification": "Baseline legacy text begins 'BSD 3-Clause License' verbatim; exact licence is named, only SPDX normalisation is missing."
+  },
+  {
+    "name": "amqp",
+    "label": "CORRECT",
+    "justification": "'BSD'/'BSD License' only; file is BSD-3-Clause, variant silent in baseline."
+  },
+  {
+    "name": "omegaconf",
+    "label": "CORRECT",
+    "justification": "Coarse BSD classifier only; main file BSD-3-Clause plus ANTLR attribution file, none distinguishable from baseline."
+  },
+  {
+    "name": "nest-asyncio2",
+    "label": "CORRECT",
+    "justification": "'BSD' twice; file header says BSD 2-Clause, which baseline does not."
+  },
+  {
+    "name": "scikit-image",
+    "label": "INCORRECT",
+    "justification": "Legacy Debian copyright text in baseline explicitly states 'License: BSD-3-Clause' per file; a human reader gets exact terms, flag is machine-format only."
+  },
+  {
+    "name": "torchvision",
+    "label": "CORRECT",
+    "justification": "Legacy 'BSD' alone; file is BSD 3-Clause."
+  },
+  {
+    "name": "sphinxcontrib-jsmath",
+    "label": "CORRECT",
+    "justification": "Coarse BSD classifier only; bundled LICENCE.rst is BSD-2-Clause."
+  },
+  {
+    "name": "opentelemetry-propagator-aws-xray",
+    "label": "CORRECT",
+    "justification": "Apache classifier with no version anywhere declared; file is Apache License 2.0."
+  },
+  {
+    "name": "jupyter-console",
+    "label": "INCORRECT",
+    "justification": "Same Jupyter text as nbconvert: baseline legacy field itself starts 'BSD 3-Clause License'; exact licence named."
+  },
+  {
+    "name": "zstd",
+    "label": "CORRECT",
+    "justification": "Legacy 'BSD' alone; file is BSD-2-Clause."
+  },
+  {
+    "name": "lancedb",
+    "label": "CORRECT",
+    "justification": "Apache classifier, no version declared; file is Apache-2.0."
+  },
+  {
+    "name": "jinja2-ansible-filters",
+    "label": "CORRECT",
+    "justification": "Baseline 'GPL3' hides that file declares two licences (GPL3 and BSD) and leaves only/or-later unstated."
+  },
+  {
+    "name": "browsermob-proxy",
+    "label": "CORRECT",
+    "justification": "Apache classifier, no version, and no bundled licence file to consult."
+  },
+  {
+    "name": "dicttoxml",
+    "label": "CORRECT",
+    "justification": "Full GPL Version 2 text in baseline, but only-vs-or-later is nowhere stated; that distinction changes obligations."
+  },
+  {
+    "name": "statsforecast",
+    "label": "INCORRECT",
+    "justification": "Legacy 'Apache Software License 2.0' names exact version beside coarse classifier; baseline answer is already precise."
+  },
+  {
+    "name": "docker-py",
+    "label": "CORRECT",
+    "justification": "Apache classifier with legacy UNKNOWN and no licence file; version silent."
+  },
+  {
+    "name": "Lazify",
+    "label": "CORRECT",
+    "justification": "Legacy 'BSD' alone and no bundled licence file; variant indeterminable."
+  },
+  {
+    "name": "vortex-data",
+    "label": "CORRECT",
+    "justification": "Declared Apache classifier but both bundled LICENSE files are MIT; baseline actively misleads."
+  },
+  {
+    "name": "catkin-pkg",
+    "label": "CORRECT",
+    "justification": "'BSD'/'BSD License' only; file is BSD-3-Clause."
+  },
+  {
+    "name": "pyrepl",
+    "label": "CORRECT",
+    "justification": "BSD classifier contradicts legacy 'MIT X11 style'; bundled text is X11-style, relation unresolved in baseline."
+  },
+  {
+    "name": "Flask-OpenID",
+    "label": "CORRECT",
+    "justification": "'BSD' twice; file is BSD-2-Clause."
+  },
+  {
+    "name": "cf-xarray",
+    "label": "INCORRECT",
+    "justification": "Legacy field is the full 'Apache License Version 2.0' text; version is explicit in baseline output."
+  },
+  {
+    "name": "lime",
+    "label": "CORRECT",
+    "justification": "Legacy 'BSD' alone, no licence file in wheel; variant silent."
+  },
+  {
+    "name": "vonage-jwt",
+    "label": "CORRECT",
+    "justification": "Apache classifier, no version, no bundled licence file."
+  },
+  {
+    "name": "pykeepass",
+    "label": "CORRECT",
+    "justification": "GPLv3 classifier + 'GPL-3.0' legacy leave only-vs-or-later unstated."
+  },
+  {
+    "name": "kubernetes-validate",
+    "label": "CORRECT",
+    "justification": "Legacy 'Apache' alone; file specifies Apache License Version 2.0."
+  },
+  {
+    "name": "dynamic-network-architectures",
+    "label": "INCORRECT",
+    "justification": "Legacy field is full Apache License Version 2.0 text; exact licence already in baseline."
+  },
+  {
+    "name": "paper-qa",
+    "label": "INCORRECT",
+    "justification": "Full Apache Version 2.0 text in legacy field beside coarse classifier; version explicit."
+  },
+  {
+    "name": "strongtyping",
+    "label": "CORRECT",
+    "justification": "Legacy CC-BY-ND-4.0 conflicts with MIT classifier; bundled LICENSE.md is CC-BY-ND-4.0, so baseline MIT half is wrong."
+  },
+  {
+    "name": "rlax",
+    "label": "CORRECT",
+    "justification": "Apache classifier, no version declared; file is Apache-2.0."
+  },
+  {
+    "name": "httpserver",
+    "label": "CORRECT",
+    "justification": "'BSD'/'BSD License', no bundled licence file; variant silent."
+  },
+  {
+    "name": "eight",
+    "label": "CORRECT",
+    "justification": "'Apache Software License' in both legacy and classifier, version nowhere; file is Apache-2.0."
+  },
+  {
+    "name": "Fuzzy",
+    "label": "CORRECT",
+    "justification": "Artistic+MIT classifiers, Artistic version and relation unstated, no bundled licence file."
+  }
+]

@@ -1,0 +1,1003 @@
+[
+  {
+    "name": "httpx",
+    "version": "0.29.0",
+    "rank": 31,
+    "tier": "1-100",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "INCORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "BSD-3-Clause"
+    ],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "",
+    "license_expression": "BSD-3-Clause",
+    "baseline": [
+      "BSD-3-Clause"
+    ],
+    "justification": "resolved by precise declared source(s) BSD-3-Clause already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "rank": 68,
+    "tier": "1-100",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "MIT OR Apache-2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License",
+      "MIT License",
+      "MIT OR Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0, MIT already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "aiosignal",
+    "version": "1.4.0",
+    "rank": 70,
+    "tier": "1-100",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "sortedcontainers",
+    "version": "2.4.0",
+    "rank": 141,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "ormsgpack",
+    "version": "1.13.1",
+    "rank": 429,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "original_label": "INCORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0",
+      "MIT"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": "Apache-2.0 OR MIT",
+    "baseline": [
+      "Apache-2.0 OR MIT"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0, MIT already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "amqp",
+    "version": "5.4.2",
+    "rank": 446,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License",
+      "AMBIGUOUS_LEGACY:BSD"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "BSD",
+    "license_expression": null,
+    "baseline": [
+      "BSD",
+      "BSD License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License; AMBIGUOUS_LEGACY:BSD"
+  },
+  {
+    "name": "webcolors",
+    "version": "25.10.0",
+    "rank": 478,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "BSD-3-Clause"
+    ],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "BSD-3-Clause",
+    "license_expression": null,
+    "baseline": [
+      "BSD License",
+      "BSD-3-Clause"
+    ],
+    "justification": "resolved by precise declared source(s) BSD-3-Clause already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "ddtrace",
+    "version": "4.18.0",
+    "rank": 501,
+    "tier": "101-1000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "NO_LICENSE_FILE"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [],
+    "legacy": "LICENSE.BSD3",
+    "license_expression": null,
+    "baseline": [
+      "LICENSE.BSD3"
+    ],
+    "justification": "truly unresolved: FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "omegaconf",
+    "version": "2.4.0",
+    "rank": 540,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "",
+    "license_expression": null,
+    "baseline": [
+      "BSD License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License"
+  },
+  {
+    "name": "rfc3987-syntax",
+    "version": "1.1.0",
+    "rank": 604,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License"
+    ],
+    "precise_declared": [
+      "MIT"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": "MIT",
+    "baseline": [
+      "MIT"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License"
+  },
+  {
+    "name": "scikit-image",
+    "version": "0.26.0",
+    "rank": 616,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "Files: *\n         Copyright: 2009-2022 the scikit-image team\n         License: B",
+    "license_expression": null,
+    "baseline": [
+      "BSD License",
+      "Files: *\n         Copyright: 2009-2022 the scikit-image team\n         License: B"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License; FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "db-dtypes",
+    "version": "1.9.0",
+    "rank": 710,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License"
+  },
+  {
+    "name": "snowflake-sqlalchemy",
+    "version": "2.1.0",
+    "rank": 797,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "INCORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": "Apache-2.0",
+    "baseline": [
+      "Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "google-cloud-monitoring",
+    "version": "2.32.0",
+    "rank": 818,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache-2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License",
+      "Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "rfc3986",
+    "version": "2.0.0",
+    "rank": 823,
+    "tier": "101-1000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "vulture",
+    "version": "2.16",
+    "rank": 875,
+    "tier": "101-1000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "MIT"
+    ],
+    "ambiguous_classifiers": [],
+    "legacy": "The MIT License (MIT)  Copyright (c) 2012-2020 Jendrik Seipp (jendrikseipp@gmail",
+    "license_expression": null,
+    "baseline": [
+      "MIT License",
+      "The MIT License (MIT)  Copyright (c) 2012-2020 Jendrik Seipp (jendrikseipp@gmail"
+    ],
+    "justification": "resolved by precise declared source(s) MIT already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "jupyter-console",
+    "version": "6.6.3",
+    "rank": 1084,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "BSD 3-Clause License  - Copyright (c) 2001-2015, IPython Development Team - Copy",
+    "license_expression": null,
+    "baseline": [
+      "BSD 3-Clause License  - Copyright (c) 2001-2015, IPython Development Team - Copy",
+      "BSD License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License; FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "nvidia-nvtx-cu12",
+    "version": "12.9.79",
+    "rank": 1085,
+    "tier": "1001-5000",
+    "findings": [
+      "CONFLICT"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "CONFLICT"
+    ],
+    "precise_declared": [
+      "Apache-2.0",
+      "LicenseRef-Proprietary"
+    ],
+    "ambiguous_classifiers": [],
+    "legacy": "Apache 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache 2.0",
+      "Other/Proprietary License"
+    ],
+    "justification": "truly unresolved: CONFLICT"
+  },
+  {
+    "name": "sqlalchemy-spanner",
+    "version": "1.21.1",
+    "rank": 1553,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "celery-types",
+    "version": "0.26.0",
+    "rank": 1814,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "INCORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": "Apache-2.0",
+    "baseline": [
+      "Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "pymilvus",
+    "version": "3.0.7",
+    "rank": 2344,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License"
+  },
+  {
+    "name": "ibm-db",
+    "version": "3.4.0",
+    "rank": 2601,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache License 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "jinja2-ansible-filters",
+    "version": "1.3.2",
+    "rank": 2730,
+    "tier": "1001-5000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [],
+    "legacy": "GPL3",
+    "license_expression": null,
+    "baseline": [
+      "GPL3"
+    ],
+    "justification": "truly unresolved: FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "browsermob-proxy",
+    "version": "0.8.0",
+    "rank": 2963,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "NO_LICENSE_FILE"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License"
+  },
+  {
+    "name": "kafka-python-ng",
+    "version": "2.2.3",
+    "rank": 3792,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache License 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "databricks-feature-engineering",
+    "version": "0.21.0",
+    "rank": 3857,
+    "tier": "1001-5000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "FILE_UNRECOGNISED"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [],
+    "legacy": "Databricks Proprietary License",
+    "license_expression": null,
+    "baseline": [
+      "Databricks Proprietary License"
+    ],
+    "justification": "truly unresolved: FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "catkin-pkg",
+    "version": "1.1.1",
+    "rank": 4888,
+    "tier": "1001-5000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License",
+      "AMBIGUOUS_LEGACY:BSD"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "BSD",
+    "license_expression": null,
+    "baseline": [
+      "BSD",
+      "BSD License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License; AMBIGUOUS_LEGACY:BSD"
+  },
+  {
+    "name": "jupyter-packaging",
+    "version": "0.12.3",
+    "rank": 5945,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:BSD License",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "BSD License"
+    ],
+    "legacy": "BSD 3-Clause License  Copyright (c) 2017, Project Jupyter All rights reserved.  ",
+    "license_expression": null,
+    "baseline": [
+      "BSD 3-Clause License  Copyright (c) 2017, Project Jupyter All rights reserved.  ",
+      "BSD License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:BSD License; FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "lime",
+    "version": "0.2.0.1",
+    "rank": 6816,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_LEGACY"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_LEGACY:BSD"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [],
+    "legacy": "BSD",
+    "license_expression": null,
+    "baseline": [
+      "BSD"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_LEGACY:BSD"
+  },
+  {
+    "name": "teradataml",
+    "version": "20.0.0.12",
+    "rank": 6919,
+    "tier": "5001-15000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX",
+      "FILE_UNRECOGNISED"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [
+      "LicenseRef-Proprietary"
+    ],
+    "ambiguous_classifiers": [],
+    "legacy": "Teradata License Agreement",
+    "license_expression": null,
+    "baseline": [
+      "Other/Proprietary License",
+      "Teradata License Agreement"
+    ],
+    "justification": "truly unresolved: FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "pyodata",
+    "version": "1.12.3",
+    "rank": 7523,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License Version 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache License Version 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "json-spec",
+    "version": "0.12.0",
+    "rank": 7557,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "MULTI_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License",
+      "MULTI_CLASSIFIER"
+    ],
+    "precise_declared": [
+      "BSD-3-Clause"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License",
+      "BSD License"
+    ],
+    "legacy": "BSD-3-Clause",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License",
+      "BSD License",
+      "BSD-3-Clause"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License; MULTI_CLASSIFIER"
+  },
+  {
+    "name": "cosl",
+    "version": "1.12.1",
+    "rank": 8243,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:Apache Software License",
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License\n                                   Version 2.0, January 2004\n    ",
+    "license_expression": null,
+    "baseline": [
+      "Apache License\n                                   Version 2.0, January 2004\n    ",
+      "Apache Software License"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:Apache Software License; FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "pykeepass",
+    "version": "4.2.0",
+    "rank": 8405,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "AMBIGUOUS_LEGACY"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "AMBIGUOUS_CLASSIFIER:GNU General Public License v3 (GPLv3)",
+      "AMBIGUOUS_LEGACY:GPL-3.0"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [
+      "GNU General Public License v3 (GPLv3)"
+    ],
+    "legacy": "GPL-3.0",
+    "license_expression": null,
+    "baseline": [
+      "GNU General Public License v3 (GPLv3)",
+      "GPL-3.0"
+    ],
+    "justification": "truly unresolved: AMBIGUOUS_CLASSIFIER:GNU General Public License v3 (GPLv3); AMBIGUOUS_LEGACY:GPL-3.0"
+  },
+  {
+    "name": "arcticdb",
+    "version": "7.4.0",
+    "rank": 8580,
+    "tier": "5001-15000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "CORRECT",
+    "unresolved_reasons": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "precise_declared": [],
+    "ambiguous_classifiers": [],
+    "legacy": "Business Source License 1.1 (See LICENSE.txt)",
+    "license_expression": null,
+    "baseline": [
+      "Business Source License 1.1 (See LICENSE.txt)"
+    ],
+    "justification": "truly unresolved: FREE_TEXT_NON_SPDX"
+  },
+  {
+    "name": "gfpgan",
+    "version": "1.3.8",
+    "rank": 9722,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "FILE_EXTRA"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License Version 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache License Version 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "aws-cdk.aws-s3",
+    "version": "1.204.0",
+    "rank": 10312,
+    "tier": "5001-15000",
+    "findings": [],
+    "original_label": "INCORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [],
+    "legacy": "Apache-2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "android_backup",
+    "version": "0.2.0",
+    "rank": 11926,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache-2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache Software License",
+      "Apache-2.0"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "solara-ui",
+    "version": "1.69.2",
+    "rank": 13202,
+    "tier": "5001-15000",
+    "findings": [
+      "FREE_TEXT_NON_SPDX"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "MIT"
+    ],
+    "ambiguous_classifiers": [],
+    "legacy": "The MIT License (MIT)\n        \n        Copyright (c) 2022 Maarten A. Breddels\n  ",
+    "license_expression": null,
+    "baseline": [
+      "MIT License",
+      "The MIT License (MIT)\n        \n        Copyright (c) 2022 Maarten A. Breddels\n  "
+    ],
+    "justification": "resolved by precise declared source(s) MIT already in baseline output; coarse/free-text flag adds no silent risk"
+  },
+  {
+    "name": "alibabacloud-gpdb20160503",
+    "version": "5.14.3",
+    "rank": 14070,
+    "tier": "5001-15000",
+    "findings": [
+      "AMBIGUOUS_CLASSIFIER",
+      "NO_LICENSE_FILE"
+    ],
+    "original_label": "CORRECT",
+    "r1_label": "INCORRECT",
+    "unresolved_reasons": [],
+    "precise_declared": [
+      "Apache-2.0"
+    ],
+    "ambiguous_classifiers": [
+      "Apache Software License"
+    ],
+    "legacy": "Apache License 2.0",
+    "license_expression": null,
+    "baseline": [
+      "Apache License 2.0",
+      "Apache Software License"
+    ],
+    "justification": "resolved by precise declared source(s) Apache-2.0 already in baseline output; coarse/free-text flag adds no silent risk"
+  }
+]

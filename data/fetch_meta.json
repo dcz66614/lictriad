@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "frame_url": "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json",
+    "frame_last_update": "2026-12-01 06:58:41",
+    "frame_sha256": "d502e930718526669932733ad284d921e2bcd6b315148c810382a9d20113c9e0",
+    "frame_rows": 15000,
+    "fetch_date": "2026-12-24"
+  },
+  "failures": [],
+  "stopped_429": false,
+  "sample_n": 538,
+  "sample_n_corrected": 550,
+  "sample_n_note": "sample_n=538 as originally written is a counting bug: run_sample.py applied pilot exclusion to the 1-100 census stratum (88+150*3=538). The snapshot contains the full census (all 12 pilot census ranks present) plus 150 per random stratum with pilot ranks excluded = preregistered 550. See RESULTS_SUMMARY reconciliation."
+}
